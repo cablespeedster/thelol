@@ -1,0 +1,99 @@
+:root {
+  color-scheme: light;
+  --teal: #069494;
+  --dark-teal: #056d6d;
+  --ink: #263d3b;
+  --muted: #647572;
+  --line: #e5eeea;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.8; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #d5aa6b; outline-offset: 4px; }
+
+.sidebar { position: fixed; top: 0; right: 0; bottom: 0; width: 285px; overflow-y: auto; background: var(--dark-teal); color: #fff; text-align: center; display: flex; flex-direction: column; }
+.brand { display: block; padding: 46px 24px 33px; text-decoration: none; }
+.brand-mark { width: 130px; height: 130px; margin: 0 auto 21px; border-radius: 50%; background: #fff; color: var(--dark-teal); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.brand-mark-small { font-size: 9px; font-weight: 700; letter-spacing: .18em; }
+.brand-mark-script { margin: 5px 0 7px; font-family: Georgia, serif; font-size: 32px; font-style: italic; }
+.brand-name { display: block; font-family: Georgia, serif; font-size: 20px; font-weight: 700; }
+.brand-description { display: block; margin-top: 8px; color: #e0f3f1; font-family: Georgia, serif; font-size: 13px; font-style: italic; line-height: 1.6; }
+.sidebar nav { border-top: 1px solid rgba(255,255,255,.25); }
+.sidebar nav a { display: block; padding: 12px; border-bottom: 1px solid rgba(255,255,255,.25); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-decoration: none; }
+.sidebar nav a:hover, .sidebar nav a:focus-visible { background: #fff; color: var(--dark-teal); }
+.sidebar-note { margin: auto 15px 26px; color: #e0f3f1; font-family: Georgia, serif; font-size: 12px; font-style: italic; }
+.sidebar-note span { padding-left: 5px; font-style: normal; }
+
+main { margin-right: 285px; }
+.content { width: min(100% - 96px, 900px); margin: 0 auto; }
+.hero-art { height: 270px; overflow: hidden; }
+.hero-art svg { display: block; width: 100%; height: 100%; }
+.hero-copy { padding-top: 62px; padding-bottom: 72px; }
+.eyebrow { margin: 0 0 20px; color: var(--dark-teal); font-size: 10px; font-weight: 700; letter-spacing: .18em; line-height: 1.4; }
+.hero-copy .eyebrow span { display: inline-block; width: 22px; height: 1px; margin: 0 9px 3px 0; background: #94c2b9; }
+.hero-copy .eyebrow span:last-child { margin: 0 0 3px 9px; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.035em; line-height: 1.13; }
+h1 { margin-bottom: 23px; font-size: clamp(42px, 5vw, 68px); }
+h1 em, h2 em { color: var(--teal); font-weight: 400; }
+.intro { max-width: 590px; margin-bottom: 27px; color: var(--muted); font-size: 16px; }
+.text-link, .footer-inner a { color: var(--dark-teal); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-decoration: none; }
+.text-link { display: inline-block; padding-bottom: 5px; border-bottom: 1px solid #a7cfca; }
+.text-link span { padding-left: 8px; font-size: 15px; }
+.text-link:hover, .footer-inner a:hover { color: var(--ink); }
+
+.section { padding: 76px 0; border-top: 1px solid var(--line); scroll-margin-top: 20px; }
+.section-grid, .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 65px; }
+h2 { margin-bottom: 0; font-size: clamp(36px, 4vw, 48px); }
+.section-copy { color: var(--muted); }
+.section-copy p:last-child { margin-bottom: 0; }
+.lead { color: var(--ink); font-family: Georgia, serif; font-size: 19px; line-height: 1.5; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 40px; }
+.section-heading > p { max-width: 260px; margin-bottom: 4px; color: var(--muted); }
+.feature-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-top: 43px; }
+.feature { display: flex; align-items: flex-start; gap: 14px; }
+.feature-icon { flex: 0 0 42px; height: 42px; border-radius: 50%; background: #eaf5f2; color: var(--dark-teal); font-size: 20px; line-height: 42px; text-align: center; }
+.feature h3 { margin: 0 0 5px; font-family: Georgia, serif; font-size: 16px; font-weight: 400; }
+.feature p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.small-note { margin: 32px 0 0; color: var(--muted); font-size: 12px; font-style: italic; }
+.contact { background: #f7faf8; }
+.location { padding-top: 8px; color: var(--dark-teal); font-size: 10px; font-weight: 700; letter-spacing: .14em; }
+.location span { padding-right: 7px; font-size: 16px; }
+footer { padding: 25px 0; border-top: 1px solid var(--line); }
+.footer-inner { display: flex; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 11px; }
+.footer-inner p { margin: 0; }
+.footer-inner p span { padding: 0 5px; color: var(--teal); }
+
+@media (max-width: 800px) {
+  .sidebar { position: static; width: auto; }
+  .brand { padding: 25px 20px 20px; }
+  .brand-mark { width: 92px; height: 92px; margin-bottom: 10px; }
+  .brand-mark-script { font-size: 25px; }
+  .brand-mark-small { font-size: 7px; }
+  .brand-description { margin-top: 3px; }
+  .brand-description br { display: none; }
+  .sidebar nav { display: flex; justify-content: center; flex-wrap: wrap; }
+  .sidebar nav a { padding: 10px 14px; border-bottom: 0; }
+  .sidebar-note { display: none; }
+  main { margin-right: 0; }
+  .content { width: min(100% - 48px, 900px); }
+  .hero-art { height: 220px; }
+  .hero-copy { padding-top: 48px; padding-bottom: 54px; }
+  .section { padding: 55px 0; }
+}
+
+@media (max-width: 560px) {
+  .sidebar nav a { padding: 10px; font-size: 11px; }
+  .hero-art { height: 165px; }
+  .section-grid, .contact-inner { grid-template-columns: 1fr; gap: 24px; }
+  .section-heading { display: block; }
+  .section-heading > p { margin: 20px 0 0; }
+  .feature-list { grid-template-columns: 1fr; gap: 24px; margin-top: 30px; }
+  .footer-inner { flex-direction: column; gap: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
